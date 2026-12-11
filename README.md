@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, we're Karier.co 👋
 
-<!--
-**karierco/karierco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**[Karier.co](https://karier.co)** is a global job search engine built to help professionals, engineers, and job seekers discover verified opportunities worldwide.
 
-Here are some ideas to get you started:
+### 🌍 Explore Jobs by Market
+- 🇺🇸 [United States Jobs](https://karier.co/us/jobs)
+- 🇬🇧 [United Kingdom Jobs](https://karier.co/gb/jobs)
+- 🇩🇪 [Germany Jobs](https://karier.co/de/jobs)
+- 🇸🇬 [Singapore Jobs](https://karier.co/sg/jobs)
+- 🇨🇦 [Canada Jobs](https://karier.co/ca/jobs)
+- 🇦🇺 [Australia Jobs](https://karier.co/au/jobs)
+- 🇮🇳 [India Jobs](https://karier.co/in/jobs)
+- 🇸🇦 [Saudi Arabia Jobs](https://karier.co/sa/jobs)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What We're Building Here
+- Curated & auto-updated job lists for global tech and remote roles
+- Open-source career & job-market data utilities
+
+🔗 **Website:** [https://karier.co](https://karier.co)
